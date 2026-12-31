@@ -1,0 +1,11 @@
+2026-12-31 01:30:52,088 INFO Monitor started on /home/keshav/Desktop/internship/files/file_monitor/test_folder
+2026-12-31 01:31:12,119 INFO ADDED 'demo_file.txt'
+2026-12-31 01:31:24,190 INFO MODIFIED 'demo_file.txt'
+2026-12-31 01:31:36,258 INFO DELETED 'demo_file.txt'
+2026-12-31 01:33:43,463 INFO Monitor stopped
+2026-12-31 12:36:50,000 INFO Monitor started on /home/keshav/Desktop/internship/Week 3/file_monitor/test_folder
+2026-12-31 12:37:34,054 INFO ADDED 'demo_file.txt'
+2026-12-31 12:37:46,181 INFO MODIFIED 'demo_file.txt'
+2026-12-31 12:37:58,223 INFO DELETED 'demo_file.txt'
+2026-12-31 12:56:58,028 INFO Monitor stopped
+2026-12-31 12:57:03,412 INFO Monitor started on /home/keshav/Desktop/internship/Week 3/file_monitor/test_folder
